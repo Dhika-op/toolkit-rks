@@ -1,0 +1,1 @@
+# Fungsi untuk cek integritas berkas
